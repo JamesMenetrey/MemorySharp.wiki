@@ -1,3 +1,3 @@
 # Planned Changes
 
-* [Backlog](../backlog)
+* [Backlog](wiki/backlog)
