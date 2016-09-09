@@ -1,3 +1,3 @@
-# Planned Changes
-
-* [Backlog](wiki/backlog)
+# Getting Started
+* [MemorySharp Overview](http://binarysharp.com/products/memorysharp/)
+* [Roadmap](wiki/roadmap)
