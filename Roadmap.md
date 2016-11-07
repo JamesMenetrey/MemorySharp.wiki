@@ -1,3 +1,3 @@
-The new features, enhancements and issues are tracked in Trello.
+The new features, enhancements and issues are tracked in Github directly.
 
-> [Access Trello Board](https://trello.com/b/wdWr8o5M).
+> [Access the Roadmap Board](https://github.com/ZenLulz/MemorySharp/projects/1).
